@@ -1,6 +1,6 @@
 # Hi there 👋
 
-I'm Rebecca, a snack shop employee based in Virginia with a passion for frontend development.
+I'm Rebecca, a snack shop employee based in Virginia loves to explore web development and new technologies.
 
 💻 Currently building **Frontend Mentor** challenges and growing my skills one project at a time.
 
