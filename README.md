@@ -13,6 +13,7 @@ I'm Rebecca, a snack shop clerk based in Virginia who loves exploring web develo
 
  ## 🌱  What I'm Working On
  - Strengthening my JavaScript fundamentals
+ - Building small projects practice my coding skiils
 
  ## 🚀 Featured Projects
 Coming soon! I'm working on building projects and putting what I learn into practice.
